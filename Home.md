@@ -8,7 +8,7 @@
 * 참고: loginForm
 * 특이사항: <td><input type="radio" name="gender" value="male"/>
 
-CustomerService의 login함수, findCustomer함수
+ CustomerService의 login함수, findCustomer함수
 *  참고: helloMVC의 CustomerService 함수의 findeCustomer
 *  특이사항: login함수의 id와 password를 map에 있는 id와 password와 비교한다.
 
